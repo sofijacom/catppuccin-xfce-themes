@@ -1,1 +1,1 @@
-# catppuccin-xfce-themes
+# Catppuccin-xfce-themes
